@@ -1,0 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Ponnala&display=swap");
+@import "tailwindcss";
+
+@theme extend {
+  --font-serif: "Playfair Display", serif;
+  --font-ponnala: "Ponnala", cursive;
+
+  --color-rose: #e9b8b8;
+  --color-champagne: #f4e1c1;
+  --color-sand: #f9f5f1;
+  --color-stone: #5c5c5c;
+  --color-ebony: #2a2a2a;
+  --color-berry: #a2787a;
+  --color-sands: #f2e9df;
+}
+
+.parallax video {
+  transform: translateY(var(--scroll, 0px));
+  transition: transform 0.1s ease-out;
+}
